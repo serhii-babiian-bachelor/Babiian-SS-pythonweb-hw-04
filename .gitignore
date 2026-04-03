@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+dist/
+.DS_Store
+test_folder/
+result/
